@@ -1,4 +1,13 @@
 # Members
+|Name    |CCID   |
+|--------|-------|
+|Aiden Mitchell|aiden2|
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
 
 # Project Milestones
 * Part 1
