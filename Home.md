@@ -12,7 +12,7 @@
 # Project Milestones
 * Part 1
 * Part 2
-[Backlog](https://link-url-here.org)
+[Backlog](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Part-2)
 * Part 3
 * Part 4
 * Part 5
