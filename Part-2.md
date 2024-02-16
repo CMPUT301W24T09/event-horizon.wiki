@@ -71,7 +71,19 @@
 
 
 # Storyboard
+## User Story View
+![EntireUserStory](https://github.com/CMPUT301W24T09/fire-and-based/assets/109818844/facd82a3-b903-4add-84b4-3b1889107fec)
 
+## User Story View with Arrows
+![ArrowsUserStory](https://github.com/CMPUT301W24T09/fire-and-based/assets/109818844/e12f1b86-440d-4064-a307-b167b3bd3e3e)
+
+## Attendee User Story
+![AttendeeUserStory](https://github.com/CMPUT301W24T09/fire-and-based/assets/109818844/a02f593f-7c72-4e53-88a8-3cf3b175cf1d)
+
+## Organizer User Story
+![OrganizerUserStory](https://github.com/CMPUT301W24T09/fire-and-based/assets/109818844/cc481862-d27e-4bf1-a35b-98962ef6a81e)
+
+## Admin User Story
 
 
 
