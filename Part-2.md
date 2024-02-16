@@ -94,3 +94,5 @@
 
 
 # CRC
+
+![CRC](https://github.com/CMPUT301W24T09/fire-and-based/assets/109818844/b6eda0cc-98ee-4981-9a37-95b6374cc182)
