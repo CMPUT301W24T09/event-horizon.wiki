@@ -15,7 +15,7 @@
 |Ilya Nalivaiko|QR|
 |Tyler Beach|Firebase|
 |Trinity Thai|Front-end|
-|Carson Leahy-Serediak|Idendification Stuff|
+|Carson Leahy-Serediak|Identification Stuff|
 |Sumayya Taher|Front-end|
 
 
