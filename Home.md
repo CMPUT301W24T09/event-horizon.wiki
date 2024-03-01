@@ -19,7 +19,7 @@
 |Sumayya Taher|Front-end|
 
 # Meetings/Sprint Planning
-- 02/29/24(https://github.com/CMPUT301W24T09/fire-and-based/wiki/02-29-24)
+- [02/29/24](https://github.com/CMPUT301W24T09/fire-and-based/wiki/02-29-24)
 
 
 
