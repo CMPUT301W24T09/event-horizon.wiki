@@ -25,7 +25,7 @@
 
 # Project Milestones
 * Part 1
-* [Part 2](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Part-2)
+* Part 2
   * [Backlog and User Stories](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Backlog-and-User-Stories)
   * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T09/fire-and-based/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
   * [Object-Oriented Analysis](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Object%E2%80%90Oriented-Analysis)
