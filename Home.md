@@ -8,6 +8,18 @@
 |Carson Leahy-Serediak|leahyser|
 |Sumayya Taher|sntaher|
 
+# Role Assignment
+|Name    |Responsibilities |
+|--------|-------|
+|Aiden Mitchell|Image Upload Stuff|
+|Ilya Nalivaiko|QR|
+|Tyler Beach|Firebase|
+|Trinity Thai|Front-end|
+|Carson Leahy-Serediak|Idendification Stuff|
+|Sumayya Taher|Front-end|
+
+
+
 
 # Project Milestones
 * Part 1
