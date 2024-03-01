@@ -8,15 +8,6 @@
 |Carson Leahy-Serediak|leahyser|
 |Sumayya Taher|sntaher|
 
-# Role Assignment
-|Name    |Responsibilities |
-|--------|-------|
-|Aiden Mitchell|Image Upload Stuff|
-|Ilya Nalivaiko|QR|
-|Tyler Beach|Firebase|
-|Trinity Thai|Front-end|
-|Carson Leahy-Serediak|Identification Stuff|
-|Sumayya Taher|Front-end|
 
 # Meetings/Sprint Planning
 - [02/29/24](https://github.com/CMPUT301W24T09/fire-and-based/wiki/02-29-24)
