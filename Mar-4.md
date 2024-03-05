@@ -5,6 +5,8 @@
 - discussed what we've done/what's left to do
 - firebase 
 - merged branches and dealt with merge conflicts
+- discussed changes to figma
+- home page/page we see when we load the app for the very first time
 
 ## Sprint Plan
 * Goals for Wednesday/Due date 
