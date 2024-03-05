@@ -7,7 +7,7 @@
 - merged branches and dealt with merge conflicts
 
 ## Sprint Plan
-* Goals for Wednesday/Due date assigned
+* Goals for Wednesday/Due date 
   * Ilya - QR
   * Tyler - Firebase
   * Carson - User identification
