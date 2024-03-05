@@ -10,7 +10,8 @@
 
 
 # Meetings/Sprint Planning
-- [02/29/24](https://github.com/CMPUT301W24T09/fire-and-based/wiki/02-29-24)
+- [Feb 29](https://github.com/CMPUT301W24T09/fire-and-based/wiki/02-29-24)
+- [Mar 4](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Mar-4)
 
 
 
