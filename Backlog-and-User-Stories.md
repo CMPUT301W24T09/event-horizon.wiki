@@ -16,10 +16,10 @@
 ![US 01 01 02](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/10380779-6d54-4707-9e0d-e6b1ca6487f8)
 
 ### US-01.02.01
-![US 01 02 01](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/c4add661-3e67-486d-aff7-f0911bb4904d)
+![US 01 02 01 FINAL](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/6325fd76-5eb5-4417-a24f-5e8213ddae64)
 
 ### US-01.03.01
-![US 01 03 01](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/be1f6086-000d-4013-927a-c5e052d561a1)
+![US 01 03 01FINAL ](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/bbfb14ce-7229-4615-9897-6de645c27bc9)
 
 ### US-01.04.01
 ![US-01 04 01](https://github.com/CMPUT301W24T09/fire-and-based/assets/109818844/5b336de7-5d06-4bf4-8795-a492573385f2)
