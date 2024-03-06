@@ -1,4 +1,12 @@
 ## Backlog Overview
+
+- We created the issues during a meeting 
+
+- acceptance criteria has been assigned to each user story and must be met prior to closing it
+
+- Risk levels (Low, Medium and High) have been assigned
+
+
 ![backlog](https://github.com/CMPUT301W24T09/fire-and-based/assets/109818844/0522d287-dbc8-4ef8-970e-21d524b4ebce)
 
 ### US-01.01.01
