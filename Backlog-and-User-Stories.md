@@ -2,7 +2,7 @@
 
 - We created the issues during a meeting 
 
-- acceptance criteria has been assigned to each user story and must be met prior to closing it
+- Acceptance criteria has been assigned to each user story and must be met prior to closing it
 
 - Risk levels (Low, Medium and High) have been assigned
 
