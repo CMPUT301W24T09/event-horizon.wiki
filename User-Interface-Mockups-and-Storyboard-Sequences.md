@@ -1,9 +1,9 @@
 
 # Storyboard
-## User Story View
+## Mockups
 ![EntireUserStory](https://github.com/CMPUT301W24T09/fire-and-based/assets/109818844/f6eef54f-e801-4bbd-b963-2923f9dfc6c1)
 
-## User Story View with Arrows
+## Storyboard
 ![ArrowsUserStory](https://github.com/CMPUT301W24T09/fire-and-based/assets/109818844/a4bc0687-9529-4766-884a-6e1f53884600)
 
 ## Attendee User Story View
