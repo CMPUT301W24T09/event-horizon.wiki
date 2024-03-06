@@ -6,8 +6,7 @@
 
 - Risk levels (Low, Medium and High) have been assigned
 
-
-![backlog](https://github.com/CMPUT301W24T09/fire-and-based/assets/109818844/0522d287-dbc8-4ef8-970e-21d524b4ebce)
+![backlog](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/6022b1b4-5c76-4c8e-a932-57633982f0ac)
 
 ### US-01.01.01
 ![US-01.01.01](https://github.com/CMPUT301W24T09/fire-and-based/assets/109818844/e6fb849e-ad0a-4282-b94a-ffca0543233a)
