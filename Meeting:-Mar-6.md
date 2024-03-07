@@ -17,7 +17,7 @@
 ## Notes
 
 - sliding window click to show events
-- data has to be realistic (in database, something that a user would input
+- data has to be realistic (in database, something that a user would actually input)
 - is it okay to have the scan QR code in our navigation drawer (is it not accessible enough??)
     - that's okay, wouldnt want it on main page, better on the menu
 - in our UML, do we need to put all classes or just the classes we currently have? --> CLASSES WE CURRENTLY HAVE
