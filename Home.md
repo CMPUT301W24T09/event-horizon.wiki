@@ -12,7 +12,7 @@
 # Meetings/Sprint Planning
 - [Feb 29](https://github.com/CMPUT301W24T09/fire-and-based/wiki/02-29-24)
 - [Mar 4](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Mar-4)
-
+- [Mar 6](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Mar-6)
 
 
 # Project Milestones
