@@ -23,7 +23,7 @@
 - need javadoc 
 - document dependences
 - have test cases
-
+- when design screens, show other people (users of the app) and get feedback
 
 
 
