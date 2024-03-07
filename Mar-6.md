@@ -10,6 +10,9 @@
 - should we have the filtering already done? --> is filtering of events okay?
     - every event app should have that functionality, done past the halfway checkpoint
     - type of thing to show to prof to stand out
+- need javadoc 
+- document dependences
+- have test cases
 
 ##
 
@@ -20,9 +23,6 @@
 - is it okay to have the scan QR code in our navigation drawer (is it not accessible enough??)
     - that's okay, wouldnt want it on main page, better on the menu
 - in our UML, do we need to put all classes or just the classes we currently have? --> CLASSES WE CURRENTLY HAVE
-- need javadoc 
-- document dependences
-- have test cases
 - when design screens, show other people (users of the app) and get feedback
 
 
