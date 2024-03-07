@@ -6,6 +6,18 @@
 
 - Risk levels (Low, Medium and High) have been assigned
 
+## User stories completed for halfway checkpoint
+
+01.01.02 
+02.08.01
+02.09.01
+02.01.01
+02.06.01
+02.02.03
+02.05.01
+02.07.01
+01.01.01
+
 ### backlog
 ![backlog](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/6022b1b4-5c76-4c8e-a932-57633982f0ac)
 
