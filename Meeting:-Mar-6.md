@@ -74,3 +74,13 @@
 
 
 * Event filter at the end (everything is at the back)
+
+
+## Sprint Plan
+* Goals for Wednesday/Due date 
+  * Ilya - QR
+  * Tyler - Firebase
+  * Carson - User identification/xml files
+  * Aiden - Image Upload Stuff
+  * Trin - address TA feedback/figma/backlog
+  * Sumayya - nav bar/UML
