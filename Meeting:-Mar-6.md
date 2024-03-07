@@ -1,5 +1,7 @@
 ## To Do
 
+- user stories goal: finish all attendee and organizer user stories
+
 - check user story points to convince half of project has been done and risk level
 - test cases that actually test something 
 - good landing page? --> reference some app (eg Rogers place app)
