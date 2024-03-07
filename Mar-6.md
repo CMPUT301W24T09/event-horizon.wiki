@@ -14,10 +14,6 @@
 - document dependences
 - have test cases
 
-##
-
-
-
 ## Notes
 
 - sliding window click to show events
