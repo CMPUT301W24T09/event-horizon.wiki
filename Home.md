@@ -17,7 +17,7 @@
 
 # Project Milestones
 * Part 1
- - Github creation
+    - Github creation
 * Part 2
   * [Backlog and User Stories](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Backlog-and-User-Stories)
   * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T09/fire-and-based/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
