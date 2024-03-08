@@ -1,6 +1,4 @@
-## Thursday Mar 7 
-
-## Sprint plan
+## Thursday Mar 7 Sprint plan
 
 ## Tyler and Ilya
 - add javadocs/test cases
