@@ -27,6 +27,7 @@
 ## Carson 
 - adding javadocs --> eg user/main activity for user stuff
 - test cases 
-- user identification
+- user profile identification
+- events attending vs events organizing on firebase
 
 
