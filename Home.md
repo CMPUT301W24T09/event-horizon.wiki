@@ -25,6 +25,8 @@
   * [Object-Oriented Analysis](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Object%E2%80%90Oriented-Analysis)
   
 * Part 3
+[UML Project Part 3.pdf](https://github.com/CMPUT301W24T09/fire-and-based/files/14543970/UML.Project.Part.3.pdf)
+
     * [UML diagram]()
 * Part 4
 * Part 5
