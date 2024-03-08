@@ -80,4 +80,8 @@
 
 ### US-04.06.01
 
+### Bugs
+![bug b](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/f3d664cc-7f79-4c4a-b0d6-7719d7ed1e97)
 
+### Additions
+![firebase](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/b14b6a5b-a1c9-4501-bee0-5c9cac76b766)
