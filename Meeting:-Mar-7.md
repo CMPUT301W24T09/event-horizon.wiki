@@ -27,5 +27,6 @@
 ## Carson 
 - adding javadocs --> eg user/main activity for user stuff
 - test cases 
+- user identification
 
 
