@@ -82,6 +82,14 @@
 
 ### Bugs
 ![bug b](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/f3d664cc-7f79-4c4a-b0d6-7719d7ed1e97)
+![bug](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/caaa4598-bb22-4a41-ac37-b203e6c46c7d)
+![bug 2](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/80f4a39e-d1c3-4186-954d-01a58cd66715)
+![bug 3](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/0ce981ca-0547-42b0-ae60-d181908fa07f)
+![bug 4](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/201acbd1-5f6b-4c0f-85ed-9a98d71dde15)
+![bug 5](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/edee137f-08de-45cd-be8d-2c7e99074439)
+![bug 6](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/f80fab2f-3ec4-4a43-9b58-24494f4711a0)
+![bug 7](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/f96788dc-bdb5-43b5-94b8-8f87a35cfb25)
+![bug 8 ](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/9060b983-033c-47a5-8dfc-16c0abc1efba)
 
 ### Additions
 ![firebase](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/b14b6a5b-a1c9-4501-bee0-5c9cac76b766)
