@@ -6,9 +6,9 @@
 ## Storyboard
 ![ArrowsUserStory](https://github.com/CMPUT301W24T09/fire-and-based/assets/109818844/a4bc0687-9529-4766-884a-6e1f53884600)
 
-## Attending
-[Blank diagram.pdf](https://github.com/CMPUT301W24T09/fire-and-based/files/14544962/Blank.diagram.pdf)
+## Attending Events User Story
 <img width="715" alt="image" src="https://github.com/CMPUT301W24T09/fire-and-based/assets/157436470/15f38091-32fd-40e7-a706-934d4b81c18a">
+[Attending Events User Story.pdf](https://github.com/CMPUT301W24T09/fire-and-based/files/14544962/Blank.diagram.pdf)
 
 ## Organizer User Story View
 ![OrganizerUserStory](https://github.com/CMPUT301W24T09/fire-and-based/assets/109818844/047ae47a-f72b-40a8-8ca1-7599ad0e65a1)
