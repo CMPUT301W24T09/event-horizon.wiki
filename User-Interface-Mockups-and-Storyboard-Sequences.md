@@ -16,7 +16,11 @@
 [Organizer User Story.pdf](https://github.com/CMPUT301W24T09/fire-and-based/files/14545039/Organizer.User.Story.pdf)
 
 
-## Admin User Story View
-![AdminUserStory](https://github.com/CMPUT301W24T09/fire-and-based/assets/109818844/1c27ab82-6664-453b-aea3-698b50ccd249)
+## Admin User Story 
+![Blank diagram (1)](https://github.com/CMPUT301W24T09/fire-and-based/assets/157436470/9cf9d940-8cd1-4e90-90ba-715b83f14e21)
+
+[Admin User Story.pdf](https://github.com/CMPUT301W24T09/fire-and-based/files/14545079/Admin.User.Story.pdf)
+
+
 
 
