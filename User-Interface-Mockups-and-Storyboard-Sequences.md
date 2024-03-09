@@ -21,6 +21,9 @@
 
 [Admin User Story.pdf](https://github.com/CMPUT301W24T09/fire-and-based/files/14545079/Admin.User.Story.pdf)
 
+## Combined Storyboard/Mockup
+![StoryBoard](https://github.com/CMPUT301W24T09/fire-and-based/assets/157436470/d858bde9-4569-42ff-8ce3-95fc8160f9d9)
 
+[StoryBoard.pdf](https://github.com/CMPUT301W24T09/fire-and-based/files/14547853/StoryBoard.pdf)
 
 
