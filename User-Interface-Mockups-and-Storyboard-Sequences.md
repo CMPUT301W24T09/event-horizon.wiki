@@ -19,7 +19,10 @@
 
 
 ## Organizer User Story View
-![OrganizerUserStory](https://github.com/CMPUT301W24T09/fire-and-based/assets/109818844/047ae47a-f72b-40a8-8ca1-7599ad0e65a1)
+![Organizer User Story](https://github.com/CMPUT301W24T09/fire-and-based/assets/157436470/7fcaa6c9-8fe6-4799-98fc-a0005409b74d)
+
+[Organizer User Story.pdf](https://github.com/CMPUT301W24T09/fire-and-based/files/14545039/Organizer.User.Story.pdf)
+
 
 ## Admin User Story View
 ![AdminUserStory](https://github.com/CMPUT301W24T09/fire-and-based/assets/109818844/1c27ab82-6664-453b-aea3-698b50ccd249)
