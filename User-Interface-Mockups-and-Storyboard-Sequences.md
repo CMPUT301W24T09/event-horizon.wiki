@@ -13,7 +13,7 @@
 
 
 ## Attending Events User Story
-<img width="715" alt="image" src="https://github.com/CMPUT301W24T09/fire-and-based/assets/157436470/15f38091-32fd-40e7-a706-934d4b81c18a">
+![Attending Events User Story](https://github.com/CMPUT301W24T09/fire-and-based/assets/157436470/e539669a-9f7e-4f7d-a2a2-3ca99a09e0d7)
 
 [Attending Events User Story.pdf](https://github.com/CMPUT301W24T09/fire-and-based/files/14544967/Attending.Events.User.Story.pdf)
 
