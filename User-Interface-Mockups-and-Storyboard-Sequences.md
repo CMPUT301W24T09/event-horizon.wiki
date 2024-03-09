@@ -6,7 +6,8 @@
 ## Storyboard
 ![ArrowsUserStory](https://github.com/CMPUT301W24T09/fire-and-based/assets/109818844/a4bc0687-9529-4766-884a-6e1f53884600)
 
-## Attending Events User Story
+## Attending
+[Blank diagram.pdf](https://github.com/CMPUT301W24T09/fire-and-based/files/14544962/Blank.diagram.pdf)
 <img width="715" alt="image" src="https://github.com/CMPUT301W24T09/fire-and-based/assets/157436470/15f38091-32fd-40e7-a706-934d4b81c18a">
 
 ## Organizer User Story View
