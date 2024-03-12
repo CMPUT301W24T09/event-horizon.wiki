@@ -21,7 +21,7 @@
     - Github creation
 * Part 2
   * [Backlog and User Stories](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Backlog-and-User-Stories) (Updated for Project Part 3)
-  * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T09/fire-and-based/wiki/User-Interface-Mockups-and-Storyboard-Sequences) (Updated for Project Part 3)
+  * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T09/fire-and-based/wiki/User-Interface-Mockups-and-Storyboard-Sequences-(Updated-from-Project-Part-2)) (Updated for Project Part 3)
   * [Object-Oriented Analysis](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Object%E2%80%90Oriented-Analysis)
   
 * Part 3
