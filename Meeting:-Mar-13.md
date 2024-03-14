@@ -1,5 +1,6 @@
 ## Wednesday Mar 13 Demo
 
+# TA NOTES
 - Q How do I know I'm a new user
 
 - Make user page lighter color? 
@@ -29,3 +30,14 @@
 - This might be the brain rot speaking, but since we need the functionality to have an automatically created default profile pic, and since we aren't necessarily forcing the user to enter any details, we won't have anything to use for the picture. So maybe if we strong arm the user into imputing at minimum a username or nickname, we'd at least have some data to use for photo generation. 
 
 - Lots of work left. Everyone needs internal deliverables. We can decide on this then show her next week.
+
+# TEAM NOTES
+- Smaller pushes more often
+- Pull from main often. Always check before you code.
+- Better comments
+- Pair programming
+- Assign responsibility for pull request on github
+- RECYCLER VIEW FOR IMAGE STORING. Do pages for events so I don't have to cache 1000 images.
+
+# PLAN
+- Meet
