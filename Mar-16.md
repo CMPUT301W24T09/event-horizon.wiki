@@ -3,7 +3,7 @@
   * Tyler - javadocs/figma (refactoring post meeting and admin)
   * Carson - javadocs
   * Aiden - javadocs/refactoring classes
-  * Trin - javadocs
+  * Trin - javadocs/UI
   * Sumayya - UI --> XML files by Monday/dealing conflicts 
 
 # Discussed 
