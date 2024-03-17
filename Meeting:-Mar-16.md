@@ -8,8 +8,9 @@
 
 # Discussed 
 
-- figma and the app flow (QR code/profile tab)
+- figma and the app flow (QR code/profile tab/etc)
 - re-evaluated UI of the app
+- how to show user stories with UI
 - no more profile tab in event page (just 3) 
 - disable geolocation tracking for all events or just one event? -> all events
 - updated object parameters
