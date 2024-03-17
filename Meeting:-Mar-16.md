@@ -13,6 +13,7 @@
 - no more profile tab in event page (just 3) 
 - disable geolocation tracking for all events or just one event? -> all events
 - updated object parameters
+- object representation in classes
 - Revamp UI / Firebase Testing
 - XML Files ?
 - Intent Testing
