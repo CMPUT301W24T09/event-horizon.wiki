@@ -1,0 +1,19 @@
+## Sprint Plan to show TA next week
+  * Ilya - notification (Firebase API)
+  * Tyler - unit tests, events creation (organizer) functions
+  * Carson - profile picture deterministically generated (default pic)
+  * Aiden - all image stuff, enforce sizes of images
+  * Trin - xml files (all the figma screens)
+  * Sumayya - UI tests/flow of the UI --> espresso recommended
+
+# Discussed 
+
+- how user id uniquely generated is fine 
+- discussed figma
+     - username checks out
+     - plus button and qr scanner button checks out --> wouldnt hurt to swap places but discuss/show to others 
+     - looks much better 
+     - for demo, make sure to have some real data
+- NULL thing in database 
+
+
