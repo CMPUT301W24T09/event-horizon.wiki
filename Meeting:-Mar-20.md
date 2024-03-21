@@ -15,5 +15,9 @@
      - looks much better 
      - for demo, make sure to have some real data
 - NULL thing in database 
+- should attendees be able to checkout of an event? --> not an explicit requirement/SKIPPPPP
+- should attendees not be allowed to check in to an event unless theyre within a certain range (using geolocation) --> maybe
+     - events could be online as well so nope 
+    - verification part of geolocation? --> organizer should be able to optionally add a check for whether the attendees are in the vicinity 
 
 
