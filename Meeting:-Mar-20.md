@@ -19,5 +19,7 @@
 - should attendees not be allowed to check in to an event unless theyre within a certain range (using geolocation) --> maybe
      - events could be online as well so nope 
     - verification part of geolocation? --> organizer should be able to optionally add a check for whether the attendees are in the vicinity 
+- more than one organizer, all have same permissions --> button to enter users organize to add them (preview profile to see if have right person)
+- delete organizer? only if all organizers are gone, maybe have a popup (if delete organizer also delete this event(s))
 
 
