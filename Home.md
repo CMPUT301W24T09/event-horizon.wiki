@@ -31,12 +31,12 @@
   
 * Part 3
   * [Backlog and User Stories](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Backlog-and-User-Stories) (Updated for Project Part 3)
-         - TA feedback: acceptance criteria, update more often
+         * TA feedback: acceptance criteria, update more often
   * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T09/fire-and-based/wiki/User-Interface-Mockups-and-Storyboard-Sequences-(Updated-from-Project-Part-2)) (Updated for Project Part 3)
-        - TA feedback: make it more clear, add better arrows
+        * TA feedback: make it more clear, add better arrows
   * [Object-Oriented Analysis](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Object%E2%80%90Oriented-Analysis) (Updated for Project Part 3)
-           - TA feedback: added specific classes
-    * [UML Project Part 3.pdf](https://github.com/CMPUT301W24T09/fire-and-based/files/14543970/UML.Project.Part.3.pdf)
-    * [UML](https://github.com/CMPUT301W24T09/fire-and-based/wiki/UML)
+           * TA feedback: added specific classes
+  * [UML Project Part 3.pdf](https://github.com/CMPUT301W24T09/fire-and-based/files/14543970/UML.Project.Part.3.pdf)
+  * [UML](https://github.com/CMPUT301W24T09/fire-and-based/wiki/UML)
 * Part 4
 * Part 5
