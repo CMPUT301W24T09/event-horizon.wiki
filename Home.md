@@ -40,5 +40,6 @@
            * TA feedback: added specific classes
   * [UML Project Part 3.pdf](https://github.com/CMPUT301W24T09/fire-and-based/files/14543970/UML.Project.Part.3.pdf)
   * [UML](https://github.com/CMPUT301W24T09/fire-and-based/wiki/UML)
+  * [Intent Testing](https://github.com/CMPUT301W24T09/fire-and-based/tree/intent-testing)
 * Part 4
 * Part 5
