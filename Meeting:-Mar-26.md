@@ -14,3 +14,13 @@ same goals as last time
 ## Questions for Hareem 
 
 - ask about the figma --> should we redo the storyboard with the figma? (currently with screenshots of the app)
+
+**ADMIN QUESTION FOR HAREEME**
+
+Question; Should we have a seperate tab for deleting images?
+Currently we have 3 tabs 
+1. Browse Events ( You can delete event banners as admin here ) 
+2. Browse Users ( You can delete use profile pictures as admin here ) 
+3. Browse Images ( Here you see all images as admin here ) 
+
+** Should we have browse images or is the fact that you can delete images from browse events and browse profiles good enough? **
