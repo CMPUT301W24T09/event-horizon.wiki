@@ -1,10 +1,15 @@
-## Sprint Plan for Wed
+## Sprint Plan for Wed 
+same goals as last time
   * Ilya - notification (Firebase API)
   * Tyler - unit tests, events creation (organizer) functions
   * Carson - profile picture deterministically generated (default pic)
   * Aiden - all image stuff, enforce sizes of images
   * Trin - xml files (all the figma screens)
   * Sumayya - UI tests/flow of the UI --> espresso recommended
+
+## Discussed
+
+- dealt with merging/merge conflicts
 
 ## Questions for Hareem 
 
