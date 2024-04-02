@@ -1,3 +1,9 @@
+## Mockups
+
+## Admin Mockups
+
+![admin ](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/425715d1-0bec-4ef9-ad1d-824d4115943b)
+
 ## Browsing Events User Story
 ![Browsing Events User Story](https://github.com/CMPUT301W24T09/fire-and-based/assets/157436470/412eee9f-a5db-4f40-a8f9-ac22cf602074)
 
