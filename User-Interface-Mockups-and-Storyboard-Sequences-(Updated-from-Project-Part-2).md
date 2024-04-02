@@ -1,8 +1,11 @@
 ## Mockups
 
-## Admin Mockups
-
-![admin ](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/425715d1-0bec-4ef9-ad1d-824d4115943b)
+![1stMockup](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/ead517d0-35cd-4f95-bac0-59109c19b57b)
+![2ndMockup](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/17395853-032c-4ace-a712-c32da69be41d)
+![3rd mockup ](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/aed7ad22-6b69-477b-99bb-33ae1600ae97)
+![4thmockup](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/1b60b1e3-15e0-419c-a1b9-4c3e47c41ca1)
+![5thmockup](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/15902c43-edc0-45a8-a099-1c7996af24d5)
+![6thmockup](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/bfa83cd5-0b5c-4260-afce-8b4fcd1c5e14)
 
 ## Browsing Events User Story
 ![Browsing Events User Story](https://github.com/CMPUT301W24T09/fire-and-based/assets/157436470/412eee9f-a5db-4f40-a8f9-ac22cf602074)
