@@ -44,3 +44,4 @@
   * [Intent Testing](https://github.com/CMPUT301W24T09/fire-and-based/tree/intent-testing)
   * [Unit Testing](https://github.com/CMPUT301W24T09/fire-and-based/tree/archived-UnitTesting)
 * Part 4
+  * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T09/fire-and-based/wiki/User-Interface-Mockups-and-Storyboard-Sequences-(Updated-from-Project-Part-2)) (Updated for Project Part 4) * TA feedback: uploaded the mockups from figma
