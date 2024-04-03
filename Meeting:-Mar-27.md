@@ -18,3 +18,12 @@
      - dont get stuck on QR code/adding info bc ur wasting time and want to show other functionality to impress profs
 - some other color could give it more life
 - new notifications since the last time it was checked --> if read/unread
+
+## What's blocking us
+
+- TYLER: NONE 
+- TRINITY: NONE
+- ILYA: NONE
+- AIDEN: NONE 
+- CARSON: NONE
+- SUMAYYA: NONE
