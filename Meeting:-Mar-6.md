@@ -1,4 +1,13 @@
-## To Do
+## Sprint Plan
+* Goals for Wednesday/Due date 
+  * Ilya - QR
+  * Tyler - Firebase
+  * Carson - User identification/xml files
+  * Aiden - Image Upload Stuff
+  * Trin - address TA feedback/figma/backlog
+  * Sumayya - nav bar/UML
+
+## What we need to Do
 
 - user stories goal: finish all attendee and organizer user stories
 
@@ -24,13 +33,6 @@
     - that's okay, wouldnt want it on main page, better on the menu
 - in our UML, do we need to put all classes or just the classes we currently have? --> CLASSES WE CURRENTLY HAVE
 - when design screens, show other people (users of the app) and get feedback
-
-
-
-
-
-
-
 
 # TA COMMENTS
 * Make event page font smaller (ez fix)
@@ -75,12 +77,3 @@
 
 * Event filter at the end (everything is at the back)
 
-
-## Sprint Plan
-* Goals for Wednesday/Due date 
-  * Ilya - QR
-  * Tyler - Firebase
-  * Carson - User identification/xml files
-  * Aiden - Image Upload Stuff
-  * Trin - address TA feedback/figma/backlog
-  * Sumayya - nav bar/UML
