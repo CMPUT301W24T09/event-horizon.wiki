@@ -20,6 +20,7 @@
 - [Mar 20](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Meeting:-Mar-20)
 - [Mar 26](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Meeting:-Mar-26)
 - [Apr 1](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Meeting:-Apr-1)
+- [Apr 3](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Meeting:-Apr-3)
 
 
 # Project Milestones
