@@ -43,11 +43,11 @@
   * [Unit Testing](https://github.com/CMPUT301W24T09/fire-and-based/tree/archived-UnitTesting)
   
 How we addressed TA feedback 
-               * made the storyboard legible (not blurry anymore) so that the transitions are readable
-               * added better arrows/improved our storyboard diagram by making it with online software rather than drawing it 
-               * added acceptance criteria and US workflow/description for each of the user stories
-               * have been updating the backlog more frequently
-               * added the requested classes for the Object Oriented Analysis (location class, dashboard to show analytics, milestone class to track attendance and send notifications to organizers)
+- made the storyboard legible (not blurry anymore) so that the transitions are readable
+- added better arrows/improved our storyboard diagram by making it with online software rather than drawing it 
+- added acceptance criteria and US workflow/description for each of the user stories
+- have been updating the backlog more frequently
+- added the requested classes for the Object Oriented Analysis (location class, dashboard to show analytics, milestone class to track attendance and send notifications to organizers)
                
 
 
