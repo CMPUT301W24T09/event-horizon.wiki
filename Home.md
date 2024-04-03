@@ -53,6 +53,7 @@ How we addressed TA feedback from part 2
   * [Live Backlog](https://github.com/orgs/CMPUT301W24T09/projects/2/views/3) (Updated for part 4)
   * [Backlog and User Stories](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Backlog-and-User-Stories) (Updated for part 4)
   * [Intent Testing](https://github.com/CMPUT301W24T09/fire-and-based/tree/intent-testing) (new branch made for part 4)
+  * [UML]() (Updated for part 4)
 
 
 How we addressed TA feedback from part 3
