@@ -41,7 +41,8 @@
   * [UML](https://github.com/CMPUT301W24T09/fire-and-based/wiki/UML)
   * [Intent Testing](https://github.com/CMPUT301W24T09/fire-and-based/tree/intent-testing)
   * [Unit Testing](https://github.com/CMPUT301W24T09/fire-and-based/tree/archived-UnitTesting)
-  * How we addressed TA feedback 
+  
+How we addressed TA feedback 
                * made the storyboard legible (not blurry anymore) so that the transitions are readable
                * added better arrows/improved our storyboard diagram by making it with online software rather than drawing it 
                * added acceptance criteria and US workflow/description for each of the user stories
