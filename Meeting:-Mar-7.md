@@ -29,3 +29,15 @@
 - events attending vs events organizing on firebase
 
 
+## What's blocking us
+
+- TYLER: NONE 
+- TRINITY: NONE
+- ILYA: NONE
+- AIDEN: NONE 
+- CARSON: NONE
+- SUMAYYA: NONE
+
+
+
+
