@@ -57,6 +57,7 @@ How we addressed TA feedback from part 2
 
 How we addressed TA feedback from part 3
 - added a link to the live backlog (already existed but was not as accessible as it now is)
+- keeping the backlog up to date and updating it often
 - incorporated error handling and field validation checks in the code base 
 - Unit testing done for all classes or scenario, wrote tests that are beyond basic checks.
 - UI testing covered 
