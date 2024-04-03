@@ -33,3 +33,11 @@
 - swipe to go back far enough to get to initial loading screen --> will get stuck there (bug) --> added to github issues
 - no dark mode --> could force light mode
 
+## What's blocking us
+
+- TYLER: NONE 
+- TRINITY: NONE
+- ILYA: NONE
+- AIDEN: NONE 
+- CARSON: NONE
+- SUMAYYA: NONE
