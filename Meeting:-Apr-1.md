@@ -11,8 +11,8 @@
 * TRIN - UML
 * TRIN - fix some XML to match Figma
 * ILYA - NOTIFS WITH MILESTONES 
-* SUMA - Fix deletion ( FOR ADMIN )
-* SUMA - Check that username != null when tryiing to join an event - if null then enforce username 
+* SUMAYYA - Fix deletion ( FOR ADMIN )
+* SUMAYYA - Check that username != null when tryiing to join an event - if null then enforce username 
 
 ## Discussed
 
@@ -26,3 +26,4 @@
 - ILYA: NONE
 - AIDEN: NONE 
 - CARSON: NONE
+- SUMAYYA: NONE
