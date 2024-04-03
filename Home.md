@@ -33,15 +33,22 @@
 * Part 3
 
   * [Backlog and User Stories](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Backlog-and-User-Stories) (Updated for Project Part 3)
-         * TA feedback: acceptance criteria, update more often
   * [Live Backlog](https://github.com/orgs/CMPUT301W24T09/projects/2/views/3)
   * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T09/fire-and-based/wiki/User-Interface-Mockups-and-Storyboard-Sequences-(Updated-from-Project-Part-2)) (Updated for Project Part 3)
-        * TA feedback: make it more clear, add better arrows
   * [Object-Oriented Analysis](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Object%E2%80%90Oriented-Analysis) (Updated for Project Part 3)
            * TA feedback: added specific classes
   * [UML Project Part 3.pdf](https://github.com/CMPUT301W24T09/fire-and-based/files/14543970/UML.Project.Part.3.pdf)
   * [UML](https://github.com/CMPUT301W24T09/fire-and-based/wiki/UML)
   * [Intent Testing](https://github.com/CMPUT301W24T09/fire-and-based/tree/intent-testing)
   * [Unit Testing](https://github.com/CMPUT301W24T09/fire-and-based/tree/archived-UnitTesting)
+  * How we addressed TA feedback 
+               * made the storyboard legible (not blurry anymore) so that the transitions are readable
+               * added better arrows/improved our storyboard diagram by making it with online software rather than drawing it 
+               * added acceptance criteria and US workflow/description for each of the user stories
+               * have been updating the backlog more frequently
+               * added the requested classes for the Object Oriented Analysis (location class, dashboard to show analytics, milestone class to track attendance and send notifications to organizers)
+               
+
+
 * Part 4
   * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T09/fire-and-based/wiki/User-Interface-Mockups-and-Storyboard-Sequences-(Updated-from-Project-Part-2)) (Updated for Project Part 4) * TA feedback: uploaded the mockups from figma
