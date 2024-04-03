@@ -2,6 +2,15 @@
 
 ## Meeting Notes
 
+## Sprint Plan
+* Initial tasks have been assigned
+  * Illya - QR
+  * Tyler - Firebase
+  * Carson - User identification
+  * Aiden - Image Upload Stuff
+  * Trin - Front-end
+  * Sumayya - Front-end
+
 ### TRIN NOTES
 * generate images deterministically on run time, initials --> could be same for some people → user id + name + hash (hindle suggested)
 * crc cards --> add location/dashboard (will show attendance (current attendance/attendance met)/send notification/milestones/etc)
@@ -51,13 +60,10 @@ pace will pick up
 * add home menu when organizers click the event 1 buuttonn -> Home menu for the event page in organizer flow 
 * deterministically geenerate profile pictures
 
+## What is blocking us 
 
-
-## Sprint Plan
-* Initial tasks have been assigned
-  * Illya - QR
-  * Tyler - Firebase
-  * Carson - User identification
-  * Aiden - Image Upload Stuff
-  * Trin - Front-end
-  * Sumayya - Front-end
+- TYLER: NONE 
+- TRINITY: NONE
+- ILYA: NONE
+- AIDEN: NONE 
+- CARSON: NONE
