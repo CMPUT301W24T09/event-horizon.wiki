@@ -49,7 +49,10 @@ How we addressed TA feedback
 - added the requested classes for the Object Oriented Analysis (location class, dashboard to show analytics, milestone class to track attendance and send notifications to organizers)
 
 * Part 4
-  * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T09/fire-and-based/wiki/User-Interface-Mockups-and-Storyboard-Sequences-(Updated-from-Project-Part-2)) (Updated for Project Part 4) * TA feedback: uploaded the mockups from figma
+  * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T09/fire-and-based/wiki/User-Interface-Mockups-and-Storyboard-Sequences-(Updated-from-Project-Part-2)) (Updated for Project Part 4)
+  * [Live Backlog](https://github.com/orgs/CMPUT301W24T09/projects/2/views/3) (Updated for Project Part 4)
+  * [Backlog and User Stories](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Backlog-and-User-Stories) (Updated for Project Part 4)
+
 
 How we addressed TA feedback
 - added a link to the live backlog (already existed but was not as accessible as it now is)
