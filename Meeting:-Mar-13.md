@@ -39,5 +39,4 @@
 - Assign responsibility for pull request on github
 - RECYCLER VIEW FOR IMAGE STORING. Do pages for events so I don't have to cache 1000 images.
 
-# PLAN
-- Meet
+
