@@ -20,3 +20,12 @@
 - Intent Testing
 - JavaDocs / UnitTesting
 - Meet again and discuss whos working on what
+
+## What's blocking us
+
+- TYLER: NONE 
+- TRINITY: NONE
+- ILYA: NONE
+- AIDEN: NONE 
+- CARSON: NONE
+- SUMAYYA: NONE
