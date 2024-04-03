@@ -1,9 +1,4 @@
-## Discussed
-
-- went through user stories and discussed what had to be done/what is being worked on/what has been completed/logistics of the app
-- in the browse tab we want to display the number of people in that event/checked in people
-
-## things to do/sprint plan
+## what we need to do/sprint plan
 
 * TYLER - make event poster not required 
 * TYLER - make optional attendee amount
@@ -18,3 +13,16 @@
 * ILYA - NOTIFS WITH MILESTONES 
 * SUMA - Fix deletion ( FOR ADMIN )
 * SUMA - Check that username != null when tryiing to join an event - if null then enforce username 
+
+## Discussed
+
+- went through user stories and discussed what had to be done/what is being worked on/what has been completed/logistics of the app
+- in the browse tab we want to display the number of people in that event/checked in people
+
+## What is blocking us 
+
+TYLER: NONE 
+TRINITY: NONE
+ILYA: NONE
+AIDEN: NONE 
+CARSON: NONE
