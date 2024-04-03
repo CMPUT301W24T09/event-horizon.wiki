@@ -77,3 +77,15 @@
 
 * Event filter at the end (everything is at the back)
 
+
+## What's blocking us
+
+- TYLER: NONE 
+- TRINITY: NONE
+- ILYA: NONE
+- AIDEN: NONE 
+- CARSON: NONE
+- SUMAYYA: NONE
+
+
+
