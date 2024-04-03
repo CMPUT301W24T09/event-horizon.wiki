@@ -25,3 +25,12 @@ Currently we have 3 tabs
 3. Browse Images ( Here you see all images as admin here ) 
 
 ** Should we have browse images or is the fact that you can delete images from browse events and browse profiles good enough? **
+
+## What's blocking us
+
+- TYLER: NONE 
+- TRINITY: NONE
+- ILYA: NONE
+- AIDEN: NONE 
+- CARSON: NONE
+- SUMAYYA: NONE
