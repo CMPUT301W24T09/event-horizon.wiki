@@ -52,6 +52,7 @@ How we addressed TA feedback
   * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T09/fire-and-based/wiki/User-Interface-Mockups-and-Storyboard-Sequences-(Updated-from-Project-Part-2)) (Updated for Project Part 4)
   * [Live Backlog](https://github.com/orgs/CMPUT301W24T09/projects/2/views/3) (Updated for Project Part 4)
   * [Backlog and User Stories](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Backlog-and-User-Stories) (Updated for Project Part 4)
+  * [Intent Testing] (https://github.com/CMPUT301W24T09/fire-and-based/tree/intent-testing) (new branch made for Project Part 4)
 
 
 How we addressed TA feedback
