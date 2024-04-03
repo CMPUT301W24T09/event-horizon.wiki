@@ -23,3 +23,11 @@
 - delete organizer? only if all organizers are gone, maybe have a popup (if delete organizer also delete this event(s))
 
 
+## What's blocking us
+
+- TYLER: NONE 
+- TRINITY: NONE
+- ILYA: NONE
+- AIDEN: NONE 
+- CARSON: NONE
+- SUMAYYA: NONE
