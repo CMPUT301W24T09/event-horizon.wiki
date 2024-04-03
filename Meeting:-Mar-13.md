@@ -1,5 +1,14 @@
 ## Wednesday Mar 13 Demo
 
+## Sprint Plan
+* Initial tasks have been assigned
+  * Illya - QR
+  * Tyler - Firebase
+  * Carson - User identification
+  * Aiden - Image Upload Stuff
+  * Trin - Front-end
+  * Sumayya - Front-end
+
 # TA NOTES
 - Q How do I know I'm a new user
 
@@ -38,5 +47,16 @@
 - Pair programming
 - Assign responsibility for pull request on github
 - RECYCLER VIEW FOR IMAGE STORING. Do pages for events so I don't have to cache 1000 images.
+
+
+## What is blocking us 
+
+- TYLER: NONE 
+- TRINITY: NONE
+- ILYA: NONE
+- AIDEN: NONE 
+- CARSON: NONE
+- SUMAYYA: NONE
+
 
 
