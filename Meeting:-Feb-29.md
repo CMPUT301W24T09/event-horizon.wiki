@@ -1,7 +1,3 @@
-## Thursday, Feb 29, 2024
-
-## Meeting Notes
-
 ## Sprint Plan
 * Initial tasks have been assigned
   * Illya - QR
