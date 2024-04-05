@@ -16,7 +16,21 @@
 
 ## Meeting Notes 
 
-- 
+- demo
+    - decide what you want to show during the demo and then focus on developing them for now (have to show some basic things like event creation)   
+    - show polished, important features --> - any screen that you think is worth showing
+    - show location 
+    - show push notifications (not everyone might have done this so important) 
+    - make it fast and accessible
+    - have events already in the database to show milestones for eg
+    - do we have to show admin in demo? --> prof can always ask to show
+- two important parts
+   - prof 
+   - rubric --> dont miss any deliverables, esp for part 4 
+- storyboard --> only do it if you want to later (after the demo maybe)
+- **UML/TESTS**
+- discussed what each person has done in the past week
+- choose better images 
 
 ## What is blocking us 
 
