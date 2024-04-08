@@ -8,6 +8,8 @@
 
 - milestones have been assigned (Halfway Checkpoint, Image Upload, Geolocation Verification, etc)
 
+- bugs and additional tasks were added when deemed necessary
+
 - all user stories completed
 
 - [Backlog](https://github.com/orgs/CMPUT301W24T09/projects/2)
