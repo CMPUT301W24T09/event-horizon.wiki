@@ -42,7 +42,6 @@ Part 3
   * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T09/fire-and-based/wiki/User-Interface-Mockups-and-Storyboard-Sequences-(Updated-from-Project-Part-2)) (Updated for part 3)
   * [Object-Oriented Analysis](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Object%E2%80%90Oriented-Analysis) (Updated for part 3)
   * [UML Project Part 3.pdf](https://github.com/CMPUT301W24T09/fire-and-based/files/14543970/UML.Project.Part.3.pdf)
-  * [UML](https://github.com/CMPUT301W24T09/fire-and-based/wiki/UML)
   * [Intent Testing](https://github.com/CMPUT301W24T09/fire-and-based/tree/intent-testing)
   * [Unit Testing](https://github.com/CMPUT301W24T09/fire-and-based/tree/archived-UnitTesting)
   
@@ -59,7 +58,7 @@ Part 4
   * [Backlog and User Stories](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Backlog-and-User-Stories) (Updated for part 4)
   * [Intent Testing](https://github.com/CMPUT301W24T09/fire-and-based/tree/intent-testing) (new branch made for part 4)
   * [Unit Testing](https://github.com/CMPUT301W24T09/fire-and-based/tree/UnitTesting) (new branch made for part 4)
-  * [Object-Oriented Design/UML] (Updated for part 4)
+  * [UML](https://github.com/CMPUT301W24T09/fire-and-based/wiki/UML)4) (updated for part 4)
  
 
 
