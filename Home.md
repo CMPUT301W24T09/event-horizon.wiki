@@ -10,7 +10,7 @@
 
 
 # Meetings/Sprint Planning
-- we had meetings consistently throughout the week prior to Feb 29 (started recording them formally through github when it became a project deliverable)
+- we had meetings consistently throughout the week prior to Feb 29 (we only started recording them formally when it became a project deliverable)
 - [Feb 29](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Meeting:-Feb-29)
 - [Mar 4](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Meeting:-Mar-4)
 - [Mar 6](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Meeting:-Mar-6)
@@ -63,7 +63,6 @@ How we addressed TA feedback from part 2
   * [UML](https://github.com/CMPUT301W24T09/fire-and-based/wiki/UML) (updated for part 4)
   - Tool Use: Regular and consistent use of GitHub by all team members to share files for the project deliverables, to effectively track issues, and to manage tasks.
  
-
 
 How we addressed TA feedback from part 3
 - added a link to the live backlog (already existed but was not as accessible as it now is)
