@@ -27,15 +27,15 @@
 
 # Project Milestones
 
-Part 1
+# Part 1
  - Github creation
 
-Part 2
+# Part 2
   * [Backlog and User Stories](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Backlog-and-User-Stories) 
   * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T09/fire-and-based/wiki/User-Interface-Mockups-and-Storyboard-Sequences-(Updated-from-Project-Part-2)) 
   * [Object-Oriented Analysis](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Object%E2%80%90Oriented-Analysis)
   
-Part 3
+# Part 3
 
   * [Backlog and User Stories](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Backlog-and-User-Stories) (Updated for part 3)
   * [Live Backlog](https://github.com/orgs/CMPUT301W24T09/projects/2/views/3)
@@ -52,7 +52,7 @@ How we addressed TA feedback from part 2
 - have been updating the backlog more frequently
 - added the requested classes for the Object Oriented Analysis (location class, dashboard to show analytics, milestone class to track attendance and send notifications to organizers)
 
-Part 4
+# Part 4
   * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T09/fire-and-based/wiki/User-Interface-Mockups-and-Storyboard-Sequences-(Updated-from-Project-Part-2)) (Updated for part 4)
   * [Live Backlog](https://github.com/orgs/CMPUT301W24T09/projects/2/views/3) (Updated for part 4)
   * [Backlog and User Stories](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Backlog-and-User-Stories) (Updated for part 4)
