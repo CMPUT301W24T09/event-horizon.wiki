@@ -1,6 +1,6 @@
 ## Backlog Overview
 
-- We created the issues during a meeting 
+- We all created the issues during a meeting and updated/reviewed/discussed them consistently
 
 - Acceptance criteria has been assigned to each user story and must be met prior to closing it
 
