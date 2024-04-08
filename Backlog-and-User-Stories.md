@@ -6,7 +6,7 @@
 
 - Risk levels (Low, Medium and High) have been assigned
 
-- milestones have been assigned (eg Halfway Checkpoint, Image Upload, Geolocation Verification, etc)
+- milestones have been assigned (Halfway Checkpoint, Image Upload, Geolocation Verification, etc)
 
 - all user stories completed
 
