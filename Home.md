@@ -59,6 +59,7 @@ Part 4
   * [Intent Testing](https://github.com/CMPUT301W24T09/fire-and-based/tree/intent-testing) (new branch made for part 4)
   * [Unit Testing](https://github.com/CMPUT301W24T09/fire-and-based/tree/UnitTesting) (new branch made for part 4)
   * [UML](https://github.com/CMPUT301W24T09/fire-and-based/wiki/UML) (updated for part 4)
+  - Tool Use: Regular and consistent use of GitHub by all team members to share files for the project deliverables, to effectively track issues, and to manage tasks.
  
 
 
