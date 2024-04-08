@@ -10,6 +10,7 @@
 
 
 # Meetings/Sprint Planning
+- we had meetings consistently throughout the week prior to Feb 29 (started recording them formally through github when it became a project deliverable)
 - [Feb 29](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Meeting:-Feb-29)
 - [Mar 4](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Meeting:-Mar-4)
 - [Mar 6](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Meeting:-Mar-6)
@@ -23,6 +24,7 @@
 - [Apr 3](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Meeting:-Apr-3)
 - [Apr 6](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Meeting:-Apr-6)
 - [Apr 7](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Meeting:-Apr-7)
+- [Apr 8](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Apr-8)
 
 
 # Project Milestones
