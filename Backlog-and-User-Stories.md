@@ -6,6 +6,8 @@
 
 - Risk levels (Low, Medium and High) have been assigned
 
+- milestones have been assigned (eg Halfway Checkpoint, Image Upload, Geolocation Verification, etc)
+
 - all user stories completed
 
 - [Backlog](https://github.com/orgs/CMPUT301W24T09/projects/2)
