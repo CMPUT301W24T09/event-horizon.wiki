@@ -12,10 +12,10 @@
 # Meetings/Sprint Planning
 - we had meetings consistently throughout the week prior to Feb 29 (we only started recording them formally when it became a project deliverable)
 - general contents of each meeting
-       - our sprint plan/tasks that we planned to complete
-       - our meeting notes/what we discussed (so we can refer to them later on)
-       - questions for our TA 
-       - if the TA was present, advice from our TA
+           - our sprint plan/tasks that we planned to complete
+           - our meeting notes/what we discussed (so we can refer to them later on)
+           - questions for our TA 
+            - if the TA was present, advice from our TA
 - [Feb 29](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Meeting:-Feb-29)
 - [Mar 4](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Meeting:-Mar-4)
 - [Mar 6](https://github.com/CMPUT301W24T09/fire-and-based/wiki/Meeting:-Mar-6)
