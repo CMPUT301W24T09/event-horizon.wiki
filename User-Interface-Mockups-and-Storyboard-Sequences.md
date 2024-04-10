@@ -36,7 +36,6 @@
 ## Combined Storyboard--> OLD VERSION (app has been since revamped and modelled after our mockups)
 ![StoryBoard](https://github.com/CMPUT301W24T09/fire-and-based/assets/157436470/d858bde9-4569-42ff-8ce3-95fc8160f9d9)
 
-## Link to the storyboard (to see more clearly)
 [StoryBoard.pdf](https://github.com/CMPUT301W24T09/fire-and-based/files/14547853/StoryBoard.pdf)
 
 
