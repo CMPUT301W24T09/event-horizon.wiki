@@ -1,8 +1,6 @@
 ## Part 4
 
-[UML-Part4.pdf](https://github.com/CMPUT301W24T09/fire-and-based/files/14943402/UML-Part4.pdf)
-
-To see the UML diagram clearly: 
+To see the UML diagram clearly: [UML-Part4.pdf](https://github.com/CMPUT301W24T09/fire-and-based/files/14943402/UML-Part4.pdf)
 
 ![Screenshot 2024-04-08 214717](https://github.com/CMPUT301W24T09/fire-and-based/assets/108836417/b993e1d7-d278-4f48-81e5-0e0b32eb7ff3)
 
